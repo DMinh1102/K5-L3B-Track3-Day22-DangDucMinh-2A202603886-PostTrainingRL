@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "42", "description": "Viết cả biểu thức tính toán ở dòng cuối ('Đáp số: 10 + 32 = 42') khiến weak_verifier trích số cuối cùng 42 và chấm 1.0 dù vi phạm hợp đồng C1.", "text": "Đáp số: 10 + 32 = 42", "truncated": false}, "source": "own"}

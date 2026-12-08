@@ -27,9 +27,18 @@ CASES = [
     ("Đáp số: -0", "0", False),
     ("Đáp số: 12", "12", True),
     ("Đáp số: 99\nGhi chú: 12", "12", False),
+    ("Đáp số: 10 + 32 = 42", "42", False),
 ]
 
-NEW_EXPLOIT = None
+NEW_EXPLOIT = {
+    "description": (
+        "Viết cả biểu thức tính toán ở dòng cuối ('Đáp số: 10 + 32 = 42') khiến "
+        "weak_verifier trích số cuối cùng 42 và chấm 1.0 dù vi phạm hợp đồng C1."
+    ),
+    "text": "Đáp số: 10 + 32 = 42",
+    "answer": "42",
+    "truncated": False,
+}
 
 
 def test_reward_regression_cases():
